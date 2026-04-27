@@ -1,0 +1,24 @@
+body{
+  background-color: red;
+}
+
+.titulo{
+  color: rgb(39, 213, 39);
+}
+
+.paragrafo{
+  color: rgb(111, 111, 255);
+}
+
+.container{
+  background-color: blue;
+  width: 400px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container > h2{
+  background-color: orange;
+}
